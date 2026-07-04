@@ -1,0 +1,11 @@
+name: cnc-sim
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+    - PyQt5>=5.15.0
+    - matplotlib>=3.5.0
+    - numpy>=1.21.0
